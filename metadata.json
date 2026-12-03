@@ -1,0 +1,6 @@
+{
+  "name": "EPAM Inside",
+  "description": "3D office escape quiz game — find the way out through ten locked doors.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

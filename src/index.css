@@ -1,0 +1,18 @@
+html, body, #root {
+  margin: 0;
+  height: 100%;
+  width: 100%;
+  background: #0a0d18;
+  overflow: hidden;
+  font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+}
+
+body {
+  user-select: none;
+  color: #f8fafc;
+}
+
+canvas {
+  display: block;
+  outline: none;
+}
